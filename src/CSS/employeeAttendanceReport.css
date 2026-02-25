@@ -1,0 +1,65 @@
+/* Page Background */
+.report-page {
+  padding: 30px;
+  background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+  border-radius: 12px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Container */
+.report-card {
+  background: #48cae4;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.report-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2b2d42;
+}
+
+/* Table */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #386641;
+  border-radius: 12px;
+}
+
+.report-table th {
+  background: #4361ee;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  /* border-radius: 12px; */
+}
+
+.report-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.report-table tr:hover {
+  background-color: #94d2bd;
+  transition: 0.2s ease;
+}
+
+/* Work Hours Highlight */
+.work-hours {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  color: #354f52;
+  font-style: italic;
+}

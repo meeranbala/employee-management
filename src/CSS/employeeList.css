@@ -1,0 +1,66 @@
+.employee-list-page {
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.employee-list-title {
+  margin-bottom: 20px;
+  color: #2b2d42;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #386641;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.employee-table th {
+  background: #3a86ff;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.employee-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.employee-table tr:hover {
+  background-color: #94d2bd;
+}
+
+/* Buttons */
+.edit-btn {
+  background: #2ecc71;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 5px;
+}
+
+.edit-btn:hover {
+  background: #27ae60;
+}
+
+.delete-btn {
+  background: #e63946;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 5px;
+}
+
+.delete-btn:hover {
+  background: #c1121f;
+}
